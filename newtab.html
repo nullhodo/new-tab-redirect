@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <title>New Tab</title>
+        <link
+            rel="stylesheet"
+            href="styles.css"
+        />
+    </head>
+    <body class="newtab-page">
+        <main
+            id="fallback"
+            class="shell"
+            hidden
+        >
+            <section class="panel">
+                <p
+                    id="status-message"
+                    class="status-message"
+                >
+                    リダイレクト先のURLがまだ設定されていません
+                </p>
+                <p
+                    id="status-detail"
+                    class="hint"
+                    hidden
+                ></p>
+                <div class="actions">
+                    <button
+                        id="open-options"
+                        type="button"
+                        class="btn-primary"
+                    >
+                        設定を開く
+                    </button>
+                </div>
+            </section>
+        </main>
+        <script
+            type="module"
+            src="newtab.js"
+        ></script>
+    </body>
+</html>

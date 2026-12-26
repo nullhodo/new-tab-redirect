@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <title>New Tab Redirect 設定</title>
+        <link
+            rel="stylesheet"
+            href="styles.css"
+        />
+    </head>
+    <body class="options-page">
+        <main class="shell">
+            <form
+                id="options-form"
+                class="panel"
+                novalidate
+            >
+                <div class="field">
+                    <label
+                        for="redirect-url"
+                        class="label"
+                    >
+                        リダイレクト先URL
+                    </label>
+                    <input
+                        id="redirect-url"
+                        name="redirectUrl"
+                        type="text"
+                        class="input"
+                        placeholder="https://example.com または C:\path\to\index.html"
+                        autocomplete="off"
+                        spellcheck="false"
+                    />
+                    <p class="hint">
+                        https / http / file / chrome / about に対応し、Windowsパスは自動で file:/// 形式へ変換されます
+                    </p>
+                </div>
+
+                <div class="field">
+                    <div class="toggle-row">
+                        <input
+                            id="use-tab-update"
+                            name="useTabUpdate"
+                            type="checkbox"
+                            class="checkbox"
+                        />
+                        <label
+                            for="use-tab-update"
+                            class="toggle-label"
+                        >
+                            タブ更新で遷移
+                        </label>
+                    </div>
+                    <p class="hint">
+                        有効にするとアドレスバーにフォーカスを残したまま遷移しやすくなります
+                    </p>
+                </div>
+
+                <div class="actions">
+                    <button
+                        type="submit"
+                        class="btn-primary"
+                    >
+                        保存
+                    </button>
+                    <button
+                        id="clear-btn"
+                        type="button"
+                        class="btn-secondary"
+                    >
+                        クリア
+                    </button>
+                    <span
+                        id="save-feedback"
+                        class="feedback"
+                        role="status"
+                        aria-live="polite"
+                        hidden
+                    >
+                        <svg
+                            width="16"
+                            height="16"
+                            viewBox="0 0 16 16"
+                            fill="none"
+                            aria-hidden="true"
+                        >
+                            <path
+                                d="M3 8.5L6.2 11.5L13 4.5"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="square"
+                            />
+                        </svg>
+                        <span>保存しました</span>
+                    </span>
+                </div>
+
+                <p
+                    id="error-message"
+                    class="error-message"
+                    role="alert"
+                    hidden
+                ></p>
+
+                <div
+                    id="file-notice"
+                    class="notice"
+                    hidden
+                >
+                    <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        aria-hidden="true"
+                    >
+                        <rect
+                            x="1.5"
+                            y="1.5"
+                            width="13"
+                            height="13"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                        />
+                        <path
+                            d="M8 5V8.5M8 11H8.01"
+                            stroke="currentColor"
+                            stroke-width="1.6"
+                            stroke-linecap="square"
+                        />
+                    </svg>
+                    <span>
+                        ローカルファイルを開く場合は、Chromeの拡張機能詳細ページで「ファイルの URL へのアクセスを許可する」を有効にしてください
+                    </span>
+                </div>
+
+                <div class="presets">
+                    <span class="label">プリセット</span>
+                    <div class="preset-list">
+                        <button
+                            type="button"
+                            class="preset-btn"
+                            data-url="about:blank"
+                        >
+                            空白ページ
+                        </button>
+                        <button
+                            type="button"
+                            class="preset-btn"
+                            data-url="chrome://apps/"
+                        >
+                            Chrome アプリ
+                        </button>
+                        <button
+                            type="button"
+                            class="preset-btn"
+                            data-url="chrome://bookmarks/"
+                        >
+                            ブックマーク
+                        </button>
+                        <button
+                            type="button"
+                            class="preset-btn"
+                            data-url="chrome://history/"
+                        >
+                            履歴
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </main>
+        <script
+            type="module"
+            src="options.js"
+        ></script>
+    </body>
+</html>
