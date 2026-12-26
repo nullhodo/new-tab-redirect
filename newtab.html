@@ -7,43 +7,8 @@
             content="width=device-width, initial-scale=1.0"
         />
         <title>New Tab</title>
-        <link
-            rel="stylesheet"
-            href="styles.css"
-        />
+        <script src="url-utils.js"></script>
+        <script src="newtab.js"></script>
     </head>
-    <body class="newtab-page">
-        <main
-            id="fallback"
-            class="shell"
-            hidden
-        >
-            <section class="panel">
-                <p
-                    id="status-message"
-                    class="status-message"
-                >
-                    リダイレクト先のURLがまだ設定されていません
-                </p>
-                <p
-                    id="status-detail"
-                    class="hint"
-                    hidden
-                ></p>
-                <div class="actions">
-                    <button
-                        id="open-options"
-                        type="button"
-                        class="btn-primary"
-                    >
-                        設定を開く
-                    </button>
-                </div>
-            </section>
-        </main>
-        <script
-            type="module"
-            src="newtab.js"
-        ></script>
-    </body>
+    <body></body>
 </html>

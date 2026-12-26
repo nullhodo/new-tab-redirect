@@ -12,6 +12,10 @@
     --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
 }
 
+[hidden] {
+    display: none !important;
+}
+
 *,
 *::before,
 *::after {
@@ -166,10 +170,6 @@ button:focus-visible {
     margin-left: 4px;
 }
 
-.feedback[hidden] {
-    display: none;
-}
-
 .error-message {
     margin: 16px 0 0;
     padding: 10px 12px;
@@ -190,10 +190,6 @@ button:focus-visible {
     gap: 10px;
     font-size: 12.5px;
     color: var(--ink);
-}
-
-.notice[hidden] {
-    display: none;
 }
 
 .notice svg {
