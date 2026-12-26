@@ -87,6 +87,10 @@ body {
     color: var(--muted);
 }
 
+.hint + .hint {
+    margin-top: 6px;
+}
+
 .toggle-row {
     display: flex;
     align-items: center;
